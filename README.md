@@ -1,37 +1,40 @@
-# Trabalho T2 - Aplicativo de Transportes
- 
-Projeto configurado em Java 17, apresentado na versão 21.
----
 
-Integrantes: Guilherme Rech, Lucca Frozza, Daniel Zamboni
+# Sistema de Transporte | Java
 
-## O que foi feito no T2
+Projeto acadêmico desenvolvido para a disciplina de Programação Orientada a Objetos (POO), do curso de Análise e Desenvolvimento de Sistemas da Universidade de Caxias do Sul (UCS).
 
-- Interface gráfica em Swing com quatro abas: Corridas, Solicitar corrida, Cadastros e Consultas.
-- Para escolher passageiro e motorista, o usuário digita parte do nome e seleciona na lista de resultados (JComboBox).
-- A aba Corridas tem uma JTable com todos os dados das corridas. Ao clicar numa corrida aparecem o custo e a avaliação, e dá para aceitar, iniciar, finalizar, cancelar e avaliar.
-- Os vetores foram trocados por List/ArrayList.
-- Os dados são gravados em arquivo com serialização (ObjectOutputStream e ObjectInputStream).
+## Sobre o projeto
 
-## Exceções criadas
+O projeto consiste no desenvolvimento de um sistema de transporte utilizando a linguagem Java, com foco na aplicação prática dos conceitos de programação orientada a objetos.
 
-Pacote excecao. A RegraNegocioException é a classe base das exceções de negócio:
+A proposta é utilizar os conhecimentos adquiridos durante a disciplina para modelar um sistema, estruturar suas classes, definir responsabilidades e implementar suas regras de negócio.
 
-- DadosInvalidosException: campo vazio ou em formato errado (CPF, telefone, CNH, placa, distância)
-- CpfDuplicadoException: CPF já cadastrado
-- PlacaDuplicadaException: placa já cadastrada
-- VeiculoIndisponivelException: veículo já tem motorista
-- MotoristaIndisponivelException: motorista já está em outra corrida
-- CategoriaIncompativelException: veículo não atende a categoria da corrida
-- TransicaoInvalidaException: mudança de status que não é permitida
-- AvaliacaoInvalidaException: avaliar corrida não finalizada, já avaliada ou com nota fora de 1 a 5
-- ValorIndefinidoException: calcular o valor antes de ter motorista
+## Objetivos
 
-Para os erros de arquivo: PersistenciaException, ErroGravacaoException e ErroLeituraException.
+- Aplicar os fundamentos da programação orientada a objetos.
+- Desenvolver habilidades de programação utilizando Java.
+- Trabalhar com modelagem de classes e relacionamento entre objetos.
+- Aplicar boas práticas de organização e desenvolvimento de software.
+- Desenvolver uma solução computacional para um problema contextualizado.
 
-## Correções do T1
+## Tecnologias e conceitos
 
-- O diagrama UML agora tem o sentido de navegação nos relacionamentos e inclui a classe Empresa.
-- A Empresa é a classe que guarda as listas de passageiros, motoristas, veículos e corridas.
-- As entradas agora são validadas.
-- A seleção de passageiro, motorista e veículo é sempre feita por pesquisa e escolha numa lista de resultados.
+- Java
+- Programação Orientada a Objetos (POO)
+- Modelagem UML
+- Git
+- GitHub
+
+## Contexto acadêmico
+
+| Informação | Descrição |
+|---|---|
+| Instituição | Universidade de Caxias do Sul (UCS) |
+| Curso | Análise e Desenvolvimento de Sistemas |
+| Disciplina | Programação Orientada a Objetos |
+| Semestre | 2026/2 |
+| Linguagem | Java |
+
+## Finalidade
+
+Este repositório foi criado para fins acadêmicos e educacionais, com o objetivo de consolidar os conhecimentos adquiridos durante a disciplina e demonstrar sua aplicação no desenvolvimento de software.
